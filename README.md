@@ -237,23 +237,6 @@ Exploring intelligent applications, embedded systems and IoT-based solutions.
 | 📚 HSC | Shivaji Mahavidyalaya, Udgir | **70.67%** |
 | 📖 SSC | Shyamlal Memorial High School, Udgir | **89.80%** |
 
----
-
-# 🧠 Currently Learning
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Cloud_Computing-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/System_Design-000000?style=for-the-badge"/>
-
-</p>
-
-> 🚀 **Learning by building — turning concepts into real-world projects.**
 
 ---
 
