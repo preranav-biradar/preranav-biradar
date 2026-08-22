@@ -1,171 +1,263 @@
-<h1 align="center">Hi 👋, I'm Prerana Biradar</h1>
+<h1 align="center">
+  Hi 👋, I'm Prerana Biradar
+</h1>
 
 <h3 align="center">
-Full Stack Developer • Data Analyst • IoT Enthusiast
+  Full Stack Developer • Data Analyst • IoT Enthusiast
 </h3>
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Building+Scalable+Web+Applications;Transforming+Data+into+Actionable+Insights;MERN+Stack+Developer;Aspiring+Software+Engineer+%26+Data+Analyst;Department+Rank+1+%7C+GPA+9.85" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Scalable+Web+Applications;Transforming+Data+into+Actionable+Insights;MERN+Stack+Developer;Aspiring+Software+Engineer+%26+Data+Analyst;Department+Rank+1+%7C+GPA+9.85" />
-
-</div>
-
----
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prerana-biradar-a5643b267/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/preranav-biradar)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/PreranaBiradar/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:preranabiradar6@gmail.com)
-
-</div>
-
----
-
-## 🚀 About Me
-
-🎓 Final Year Electronics & Telecommunication Engineering Student
-
-🥇 Department Rank 1 with **9.85 GPA**
-
-💻 Full Stack Developer with experience in **MERN Stack Development**
-
-📊 Passionate about **Data Analytics, Business Intelligence and Visualization**
-
-🌱 Currently learning **Ai**
-
-🏆 Completed internships in Full Stack Development 
-
-🎯 Seeking opportunities as a **Software Engineer** or **Data Analyst**
+<p align="center">
+  <a href="https://www.linkedin.com/in/prerana-biradar-a5643b267/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/preranav-biradar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/PreranaBiradar/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="mailto:preranabiradar6@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## 💼 Experience
+## 👩‍💻 About Me
 
-### MERN Stack Developer Intern | EY-GDS & AICTE
-📅 Feb 2025 – Apr 2025
+🎓 Final Year **Electronics & Telecommunication Engineering** Student
+
+🥇 **Department Rank 1** with **9.85 GPA**
+
+💻 Full Stack Developer specializing in **MERN Stack Development**
+
+📊 Passionate about **Data Analytics, Business Intelligence & Data Visualization**
+
+🤖 Currently exploring **Artificial Intelligence & Machine Learning**
+
+🏆 Completed internships in **Full Stack Development**
+
+🚀 Interested in building **scalable, user-focused and production-ready applications**
+
+🎯 Looking for opportunities as a **Software Engineer / Full Stack Developer / Data Analyst**
+
+---
+
+## ⚡ Quick Highlights
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+### 🥇
+**Rank 1**
+
+Department Rank
+
+</td>
+
+<td align="center" width="25%">
+
+### 🎓
+**9.85**
+
+GPA
+
+</td>
+
+<td align="center" width="25%">
+
+### 💻
+**MERN**
+
+Full Stack Development
+
+</td>
+
+<td align="center" width="25%">
+
+### 📊
+**Data**
+
+Analytics & BI
+
+</td>
+</tr>
+</table>
+
+---
+
+# 💼 Experience
+
+### 🚀 MERN Stack Developer Intern
+**EY-GDS & AICTE**
+
+📅 **Feb 2025 – Apr 2025**
 
 - Developed scalable full-stack web applications
-- Built responsive React interfaces
+- Built responsive and user-friendly React interfaces
 - Integrated REST APIs and backend services
-- Collaborated in Agile development environment
-
-### Full Stack Developer Intern | FitFare
-📅 Oct 2025 - May 2026
-
-- Contributed to gym management platform development
-- Worked on user, owner and admin modules
-- Assisted in AI-powered feature implementation
-- Enhanced website functionality and performance
+- Worked with modern development practices
+- Collaborated in an Agile development environment
 
 ---
 
-## 🛠️ Skills & Technologies
+### 💻 Full Stack Developer Intern
+**FitFare**
 
-### 🌐 Web Development
+📅 **Oct 2025 – May 2026**
+
+- Contributed to a gym management platform
+- Worked across user, owner and admin modules
+- Assisted in implementing AI-powered features
+- Improved website functionality and performance
+- Worked on frontend and backend integration
+
+---
+
+# 🛠️ Tech Stack
+
+## 🌐 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,tailwind,wordpress" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind" />
 </p>
 
-### 🗄️ Databases
+## ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-### 📊 Data Analytics & Visualization
+## 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-</p>
-
-### ⚙️ Tools & Platforms
+## 📊 Data Analytics
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python" />
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 </p>
 
-### 🔧 Other Skills
+## 🔧 Tools & Platforms
 
 <p>
-<img src="https://img.shields.io/badge/Embedded_Systems-FF6F00?style=for-the-badge"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
+<p>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+</p>
+
+## 🔌 Other Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Embedded_Systems-FF6F00?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/IoT-0A66C2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/REST_APIs-25A162?style=for-the-badge"/>
 </p>
 
 ---
 
-## 🏆 Achievements
+# 🚀 What I Do
 
-🥇 Department Rank 1 for Three Consecutive Semesters
+<table>
+<tr>
 
-🏅 InnovateYou Techathon 2.0 Participant
+<td width="33%" align="center">
 
-🧠 GDSC Ideathon 2022 – Consolation Prize
+## 💻
 
-✍️ Essay Writing Competition – 2nd Prize
+### Full Stack Development
+
+Building responsive frontend applications and scalable backend systems using modern web technologies.
+
+</td>
+
+<td width="33%" align="center">
+
+## 📊
+
+### Data Analytics
+
+Turning raw data into meaningful insights using Python, Excel, Power BI and Tableau.
+
+</td>
+
+<td width="33%" align="center">
+
+## 🤖
+
+### AI & IoT
+
+Exploring intelligent applications, embedded systems and IoT-based solutions.
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Analytics
+# 🏆 Achievements
 
-<div align="center">
+🏅 **Department Rank 1** for Three Consecutive Semesters
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=preranav-biradar&show_icons=true&theme=tokyonight&hide_border=true"/>
+🎓 **9.85 GPA** in B.E. E&TC Engineering
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=preranav-biradar&layout=compact&theme=tokyonight&hide_border=true"/>
+🏆 **InnovateYou Techathon 2.0** Participant
 
-</div>
+🧠 **GDSC Ideathon 2022** – Consolation Prize
 
----
-
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=preranav-biradar&theme=tokyonight&hide_border=true"/>
-
-</div>
+✍️ **Essay Writing Competition** – 2nd Prize
 
 ---
 
-
-## 🎓 Education
+# 🎓 Education
 
 | Degree | Institute | Score |
-|----------|----------|----------|
-| B.E. E&TC | Trinity College of Engineering & Research, Pune | 9.85 GPA |
-| HSC | Shivaji Mahavidyalaya, Udgir | 70.67% |
-| SSC | Shyamlal Memorial High School, Udgir | 89.80% |
+|:---|:---|:---:|
+| 🎓 B.E. E&TC | Trinity College of Engineering & Research, Pune | **9.85 GPA** |
+| 📚 HSC | Shivaji Mahavidyalaya, Udgir | **70.67%** |
+| 📖 SSC | Shyamlal Memorial High School, Udgir | **89.80%** |
 
 ---
 
-## 🤝 Let's Connect
+# 🧠 Currently Learning
 
-📧 **Email:** preranabiradar6@gmail.com
+<p align="center">
 
-💼 **LinkedIn:** [linkedin.com/in/prerana-biradar-a5643b267](https://www.linkedin.com/in/prerana-biradar-a5643b267/)
+<img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 
-🌍 **Location:** Pune, India
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Cloud_Computing-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/System_Design-000000?style=for-the-badge"/>
+
+</p>
+
+> 🚀 **Learning by building — turning concepts into real-world projects.**
 
 ---
 
-<div align="center">
+# 🌱 My Development Philosophy
 
-### ⭐ Transforming Data into Insights | Building Scalable Solutions
-
-</div>
+```text
+Learn → Build → Test → Improve → Deploy → Repeat
