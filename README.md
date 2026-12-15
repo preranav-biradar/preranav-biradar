@@ -92,7 +92,7 @@ I'm a Full Stack Developer passionate about building scalable web applications, 
       <sub>Academic Excellence</sub>
     </td>
     <td align="center" width="25%">
-      <h2>3×</h2>
+      <h2>4×</h2>
       <b>Department Rank 1</b>
       <br/>
       <sub>Consecutive Semesters</sub>
@@ -210,7 +210,7 @@ I'm a Full Stack Developer passionate about building scalable web applications, 
 
 ## 🏆 Achievements & Recognition
 
-- 🥇 Department Rank 1 for three consecutive semesters.
+- 🥇 Department Rank 1 for four consecutive semesters.
 - 🎓 Graduated with **9.85 CGPA** in B.E. Electronics & Telecommunication Engineering.
 - 🏆 InnovateYou Techathon 2.0 Participant.
 - 🧠 GDSC Ideathon 2022 – Consolation Prize.
