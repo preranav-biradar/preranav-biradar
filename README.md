@@ -32,7 +32,7 @@ I'm a Full Stack Developer passionate about building scalable web applications, 
 
 - 💼 Currently working as a **Full Stack Developer at Hously Fintech Realty**.
 - 🎓 B.E. Graduate in Electronics & Telecommunication Engineering.
-- 🥇 Achieved **9.85 CGPA** and Department Rank 1 for three consecutive semesters.
+- 🥇 Achieved **9.85 CGPA** and Department Rank 1 for four consecutive semesters.
 - 💻 Experienced in building end-to-end applications using the MERN stack.
 - 🏢 Working on CRM, CMS, API integrations, and real-estate technology solutions.
 - 🌐 Developing interactive 3D real-estate visualizations using Three.js and WebGL.
@@ -92,7 +92,7 @@ I'm a Full Stack Developer passionate about building scalable web applications, 
       <sub>Academic Excellence</sub>
     </td>
     <td align="center" width="25%">
-      <h2>3×</h2>
+      <h2>4×</h2>
       <b>Department Rank 1</b>
       <br/>
       <sub>Consecutive Semesters</sub>
