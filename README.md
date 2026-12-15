@@ -30,7 +30,7 @@
 
 I'm a Full Stack Developer passionate about building scalable web applications, intuitive digital experiences, and technology-driven solutions.
 
-- 💼 Currently working as a **Full Stack Developer at Hously Fintech Realty**.
+- 💼 Currently working as a **Full Stack Developer at Hously Finntech Realty**.
 - 🎓 B.E. Graduate in Electronics & Telecommunication Engineering.
 - 🥇 Achieved **9.85 CGPA** and Department Rank 1 for four consecutive semesters.
 - 💻 Experienced in building end-to-end applications using the MERN stack.
