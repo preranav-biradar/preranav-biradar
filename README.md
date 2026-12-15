@@ -6,7 +6,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=0076D8&center=true&vCenter=true&width=850&lines=Full+Stack+Developer+at+Hously+Fintech+Realty;Building+Scalable+Web+Applications;Developing+Interactive+3D+Experiences;MERN+Stack+%7C+Three.js+%7C+WebGL;Turning+Ideas+Into+Real+Products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=0076D8&center=true&vCenter=true&width=850&lines=Full+Stack+Developer+at+Hously+Finntech+Realty;Building+Scalable+Web+Applications;Developing+Interactive+3D+Experiences;MERN+Stack+%7C+Three.js+%7C+WebGL;Turning+Ideas+Into+Real+Products" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ I'm a Full Stack Developer passionate about building scalable web applications, 
 
 - 💼 Currently working as a **Full Stack Developer at Hously Finntech Realty**.
 - 🎓 B.E. Graduate in Electronics & Telecommunication Engineering.
-- 🥇 Achieved **9.85 CGPA** and Department Rank 1 for four consecutive semesters.
+- 🥇 Achieved **9.85 CGPA** and Department Rank 1 for three consecutive semesters.
 - 💻 Experienced in building end-to-end applications using the MERN stack.
 - 🏢 Working on CRM, CMS, API integrations, and real-estate technology solutions.
 - 🌐 Developing interactive 3D real-estate visualizations using Three.js and WebGL.
@@ -92,7 +92,7 @@ I'm a Full Stack Developer passionate about building scalable web applications, 
       <sub>Academic Excellence</sub>
     </td>
     <td align="center" width="25%">
-      <h2>4×</h2>
+      <h2>3×</h2>
       <b>Department Rank 1</b>
       <br/>
       <sub>Consecutive Semesters</sub>
